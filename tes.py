@@ -1,0 +1,13 @@
+import streamlit as st
+
+st.title("Contoh Program Streamlit")
+
+with st.form(key="my_form"):
+    nama = st.text_input("Kerin Anggraeni")
+    
+    jenis_kelamin = st.radio(
+        "Jenis_Kelamin",
+        ("Laki-laki", "Perempuan")
+    )
+    
+    submit = st.form_submit_button(label="Kirim")
